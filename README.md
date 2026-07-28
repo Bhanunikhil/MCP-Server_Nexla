@@ -117,9 +117,9 @@ The server exposes four MCP tools for AI agents:
 
 ---
 
-## 5. Engineering Challenges Addressed and Technical Solutions
+## 5. Technical Challenges Addressed in My Implementation
 
-In building this document intelligence server, I focused on solving key technical challenges that occur when integrating unstructured enterprise document data with AI models:
+When building this MCP server, I focused on solving common technical obstacles that arise when integrating unstructured enterprise PDF data with AI models. The table below outlines these challenges and the specific technical solutions I engineered in this codebase:
 
 | Real-World Challenge | Problem Impact | Technical Solution Implemented |
 |---|---|---|
